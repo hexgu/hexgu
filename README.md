@@ -4,10 +4,11 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 我是一名制片人，风光摄影爱好者
 
 
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/hexgu"><img src="https://github-stats-extended.vercel.app/api?username=hexgu&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="hexgu's GitHub stats" /></a>
+<a href="https://ghfind.com/u/hexgu?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/hexgu?variant=radar&theme=dark&lang=zh" />
+    <img src="https://ghfind.com/api/card/mini/hexgu?variant=radar&theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+  </picture>
+</a>
 
 ![](https://komarev.com/ghpvc/?username=hexgu)
