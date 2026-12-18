@@ -6,8 +6,8 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 
 <a href="https://ghfind.com/u/hexgu?ref=badge">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/hexgu?variant=radar&theme=dark&lang=zh" />
-    <img src="https://ghfind.com/api/card/mini/hexgu?variant=radar&theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/hexgu?theme=dark" />
+    <img src="https://ghfind.com/api/card/mini/hexgu?theme=light" alt="GitHub Roast 评分卡" width="440" />
   </picture>
 </a>
 
